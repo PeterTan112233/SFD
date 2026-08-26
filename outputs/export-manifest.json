@@ -1,0 +1,73 @@
+{
+  "title": "Agentic AI for Structured Finance",
+  "revision": 14,
+  "generated": "2026-08-25",
+  "provenance": {
+    "source": "User-approved implementation plan and iterative visual/content feedback",
+    "visualSystem": "Original presentation-first HTML/CSS design",
+    "generatedAsset": "Eight-emblem institutional fintech icon atlas created with built-in ImageGen and locally extracted to alpha transparency",
+    "generatedAssetPromptSummary": "A strict 4-by-2 atlas of orchestration, deal-data, cash-flow, compliance, rating, skills, MCP and governance emblems in a cohesive glass-and-metal fintech style on deep navy.",
+    "externalRequests": false,
+    "officialBrandAsset": false,
+    "entranceExperience": "Original cinematic landing page inspired by the reference's particle-led composition, reinterpreted as converging Structured Finance intelligence flows"
+  },
+  "exports": [
+    {
+      "file": "structured-finance-agentic-flow.html",
+      "format": "self-contained HTML",
+      "interaction": "seven-stage presenter-controlled reveal",
+      "initialState": "Stage 0 starts with all reveal panels hidden; the first click reveals Pool Selection, Deal Modeling and Rating Analysis",
+      "embeddedAssets": ["agentic-icon-atlas.png"],
+      "pulseConnectors": "Three animated Skills-to-agents streams and three animated MCP-to-agents streams",
+      "mcpConnectedTools": ["Moody’s Deal Library", "Cash Flow Modeling Engine", "Rating Modeling Engine"],
+      "hoverInteractions": "Capability-colored lift, glow, icon energy and status feedback across use cases, lead agent, sub-agents, MCP, Skills, Hooks, governance gates, outputs and human oversight",
+      "languageModelLayer": "A dedicated stage after the specialized sub-agents reveals the shared LLM model module, its legend and four embedded model chips",
+      "languageModelReveal": "The four agent-level LLM chips fade and resolve into view sequentially with a staggered 0.9-second transition",
+      "languageModelLegend": "Upper-right LLM capability module introduces the Large Language Model model layer",
+      "agentFeedbackLoop": "Lead Agent and specialized sub-agents are connected by parallel outbound and return energy paths with opposing arrowheads",
+      "hookCheckpointPosition": "Amber governance gates are vertically separated from the workflow arrows to prevent overlap",
+      "hookCheckpointLabels": {"P": "Policy", "V": "Validate", "A": "Approve"},
+      "humanOversightMarker": "HITL — Human-in-the-loop oversight",
+      "iconAssetResolution": "The offline HTML embeds the RGBA icon atlas as a data URI; the public preview references the matching bundled atlas filename",
+      "ambientTechnologyBackground": "Slow perspective mesh, edge orbits, scanning light and sparse breathing data nodes; frozen for export and reduced-motion preferences",
+      "structuredFinanceUseCases": ["Pool Selection", "Deal Modeling", "Rating Analysis"],
+      "sha256": "394ff8a19a3157ec4cf85c1f774c041b49c563c623b9443babe5d26bd99d1072"
+    },
+    {
+      "file": "structured-finance-agentic-flow.png",
+      "format": "PNG",
+      "width": 1920,
+      "height": 1080,
+      "state": "final",
+      "sha256": "35f0395a8afe9a84741e5229e7f6a9cfec9709be76621ee77b5141c0cb7c2eb9"
+    },
+    {
+      "file": "agentic-icon-atlas.png",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "alpha": true,
+      "usage": "Background-extracted source atlas; also embedded in the HTML export",
+      "sha256": "f5f5a3d90d83cc04151f9920b83688602b93d31365b8330085b55591e8a37601"
+    },
+    {
+      "file": "structured-finance-ai-experience.html",
+      "format": "self-contained HTML",
+      "interaction": "pointer-responsive six-stream particle architecture with vortex attraction, energy ripples, layered tranche orbits and a cinematic transition into the agentic workflow",
+      "externalRequests": false,
+      "deterministicExportMode": "?export=1",
+      "responsiveViewportsValidated": ["1920x1080", "1366x768"],
+      "destination": "structured-finance-agentic-flow.html",
+      "headline": "AI Integration for Structured Finance.",
+      "sha256": "c8565184ac0b9e3b90fef4f9947d4254a037a8f9e5744ae62fd5d9c8368706ad"
+    },
+    {
+      "file": "structured-finance-ai-experience.png",
+      "format": "PNG",
+      "width": 1920,
+      "height": 1080,
+      "state": "deterministic final landing frame",
+      "sha256": "4e6b296a833a56ff3e44609729b29519632f839c5b80984fec3468ddde1b4b67"
+    }
+  ]
+}
